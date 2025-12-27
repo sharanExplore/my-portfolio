@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background-color: #0f172a;
+    color: #e5e7eb;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #020617;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    color: #38bdf8;
+}
+
+.navbar nav a {
+    color: #e5e7eb;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar nav a:hover {
+    color: #38bdf8;
+}
+
+/* Hero */
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 8%;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero span {
+    color: #38bdf8;
+}
+
+.hero h3 {
+    margin: 15px 0;
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.6;
+    color: #cbd5f5;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 30px;
+    background: #38bdf8;
+    color: #020617;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+
+.about {
+    padding: 80px 8%;
+    background: #020617;
+}
+
+.about h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 800px;
+    line-height: 1.8;
+    color: #cbd5f5;
+    margin-bottom: 15px;
+}
+
+
+.skills {
+    padding: 80px 8%;
+}
+
+.skills h2 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+}
+
+.skill-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill-box span {
+    padding: 10px 20px;
+    background: #020617;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.contact {
+    padding: 80px 8%;
+    background: #020617;
+}
+
+.contact h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    margin-bottom: 10px;
+    color: #cbd5f5;
+}
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #020617;
+    font-size: 14px;
+}
+
+
